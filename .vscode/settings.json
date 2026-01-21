@@ -1,0 +1,28 @@
+"window.zoomLevel": 1,
+"breadcrumbs.enabled": false,
+"editor.fontSize": 20,
+"debug.console.fontSize": 20,
+"terminal.integrated.fontSize": 20,
+"editor.glyphMargin": false,
+"workbench.activityBar.location": "hidden"
+"editor,lineNumbers": "on",
+"file.eol": "\n", //Final da linha sempre será LF
+
+// Formatação e Lint"
+"editor.defaultFormatter": "esbenp.prettier-vscode",
+"editor.formatOnSave": true,
+
+"editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+},
+
+"[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+},
+"[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+},
+"[xml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+},
+
